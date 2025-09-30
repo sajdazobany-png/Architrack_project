@@ -1,0 +1,136 @@
+[33mcommit 9b9114403fe6ac2b9d8323fc42e07a01a35761b0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32missue-4[m[33m)[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Fri Aug 1 19:08:10 2025 +0300
+
+    أضفت ملفات إشعارات Firebase والتعديلات الجديدة
+
+[33mcommit 8719af915f79e6edb3c834c77015bec5aa1e65f2[m[33m ([m[1;31morigin/main[m[33m)[m
+Merge: 3b94f8b db81616
+Author: Lubaba Aldbeis <lubabaaldbeis@gmail.com>
+Date:   Fri Aug 1 12:04:24 2025 +0000
+
+    Merge branch 'feature/your-changes' into 'main'
+    
+    Initial commit
+    
+    See merge request architrack/frontend!6
+
+[33mcommit db816168dd542bbc6926b2b5b25b4fbcafa69471[m
+Author: Lubaba333 <lubabaaldbeis@gmail.com>
+Date:   Fri Aug 1 03:21:07 2025 -0700
+
+    Initial commit
+
+[33mcommit 3b94f8bc9961bfa8ebb0cc5d5c38620c3e04248e[m
+Merge: bfa14f8 2791f7a
+Author: Ghaedaa Alhalaki <ghaedaaalhalaki@gmail.com>
+Date:   Sun Jul 27 06:35:41 2025 +0000
+
+    Merge branch 'issue-4' into 'main'
+    
+    ربط وتعديل الواصفات الخارجية
+    
+    See merge request architrack/frontend!5
+
+[33mcommit 2791f7ab6bb3c106c32f2d623a22c8f73c9bcc54[m
+Merge: 24ea21b bfa14f8
+Author: Lubaba333 <lubabaaldbeis@gmail.com>
+Date:   Sat Jul 26 14:13:44 2025 -0700
+
+    B
+    Merge branch 'main' of https://gitlab.com/architrack/frontend into issue-4
+
+[33mcommit 24ea21bee5af89d1e5e549f633c47819a497d801[m
+Author: Lubaba333 <lubabaaldbeis@gmail.com>
+Date:   Sat Jul 26 14:00:25 2025 -0700
+
+    Initial commit of FrontEnd project with my changes
+
+[33mcommit 8cbd8cc3dd4a66728e3c42d045da3264ada09660[m
+Author: Lubaba333 <lubabaaldbeis@gmail.com>
+Date:   Sat Jul 26 13:53:34 2025 -0700
+
+    Initial commit of FrontEnd project with my changes
+
+[33mcommit bfa14f89dd352b907cc8b72dbc24d44d3844589d[m
+Merge: d84ed08 70a2191
+Author: Ghaedaa Alhalaki <ghaedaaalhalaki@gmail.com>
+Date:   Sat Jul 19 15:34:32 2025 +0000
+
+    Merge branch 'issue-4' into 'main'
+    
+    Issue 4
+    
+    See merge request architrack/frontend!4
+
+[33mcommit 70a21916d2d95c978f839def6c8a553bd3e62f95[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Sat Jul 19 18:11:00 2025 +0300
+
+    ربط واجهةانواع الابنية و الأنواع الفرعية  API
+
+[33mcommit bedf82be91425728691582fb22b4bf707274a71e[m[33m ([m[1;31morigin/issue-3[m[33m, [m[1;32missue-3[m[33m)[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Thu Jun 26 10:56:49 2025 +0300
+
+    رفع التعديلات
+
+[33mcommit 0ca880d663df70967881a1080b1e243f40b9bed0[m[33m ([m[1;32missue-2[m[33m)[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Sun Jun 15 23:34:07 2025 +0300
+
+    19
+
+[33mcommit d84ed08c1ab74a78bbb805c9532e9e11c7f1da32[m
+Merge: e9f7772 7bd271f
+Author: Ibrahim Hammash <ibrahimhammashsofteng@gmail.com>
+Date:   Fri May 9 17:19:34 2025 +0000
+
+    Merge branch 'issue-2' into 'main'
+    
+    Add login and signup UI for issue #2
+    
+    Closes #2
+    
+    See merge request architrack/frontend!2
+
+[33mcommit 7bd271f0f0b789e01473610c29342f057f308eb9[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Mon May 5 10:55:55 2025 +0300
+
+    Add login and signup UI for issue #2
+
+[33mcommit e9f7772418db522374a60a333f973f610828cf7c[m
+Merge: 33c20ca 217181a
+Author: Ibrahim Hammash <ibrahimhammashsofteng@gmail.com>
+Date:   Fri May 2 10:51:28 2025 +0000
+
+    Merge branch '1-project-init' into 'main'
+    
+    Initial commit
+    
+    Closes #1
+    
+    See merge request architrack/frontend!1
+
+[33mcommit 217181a5f5569159f1ceeb5c34d3266230452855[m
+Merge: d970a32 33c20ca
+Author: Ibrahim Hammash <ibrahimhammashsofteng@gmail.com>
+Date:   Fri May 2 10:51:00 2025 +0000
+
+    Merge branch 'main' into '1-project-init'
+    
+    # Conflicts:
+    #   README.md
+
+[33mcommit 33c20ca32e5c34bcd22f181b353b6e74b1fefd3d[m
+Author: Ibrahim Hammash <ibrahimhammashsofteng@gmail.com>
+Date:   Fri May 2 08:06:52 2025 +0000
+
+    Initial commit
+
+[33mcommit d970a328bc0b3ea1fcf74f398beb7b844c65c74f[m[33m ([m[1;32m1-project-init[m[33m)[m
+Author: Ghaedaa <ghaedaaalhalaki@gmail.com>
+Date:   Thu May 1 20:59:40 2025 +0300
+
+    Initial commit
